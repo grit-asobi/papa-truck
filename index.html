@@ -551,7 +551,7 @@ function frame(now){
 requestAnimationFrame(frame);
 tryAutoplay();
 </script>
-<a id="creditLink" href="credits.html" style="position:fixed;left:10px;bottom:8px;font:12px sans-serif;color:#3d4450;background:rgba(255,255,255,.75);padding:4px 8px;border-radius:10px;text-decoration:none;z-index:50">音と絵の出典</a>
-<script>setInterval(()=>{const a=document.getElementById('creditLink'); if(a&&typeof S!=='undefined') a.style.display=S.mode==='title'?'':'none';},500);</script>
+<a id="creditLink" href="credits.html" style="position:fixed;right:10px;top:8px;display:none;font:12px sans-serif;color:#3d4450;background:rgba(255,255,255,.75);padding:4px 8px;border-radius:10px;text-decoration:none;z-index:50">音と絵の出典</a>
+<script>setInterval(()=>{const a=document.getElementById('creditLink'); if(a&&typeof S!=='undefined') a.style.display=S.mode==='end'?'':'none';},500);</script>
 </body>
 </html>
